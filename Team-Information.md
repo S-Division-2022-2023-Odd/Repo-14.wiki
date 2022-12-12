@@ -1,8 +1,8 @@
 |Sl.no|Student Name|Student USN|Roll no|
 |-----|------------|-----------|-------|
-|1|Anirudh|01FE22BEC298|
+|1|Anirudh|01FE22BEC298|1939|
 |2|Abhay k|
 |3|Soniya Patil|01FE22BEE104|1955|
-|4|Ganga Aralikatti|
-|5|Sanika|
+|4|Ganga Aralikatti|01FE22BEC306|1947|
+|5|Sanika|01FE22BEI061|
     
