@@ -1,4 +1,4 @@
-``|Sl.no|Student Name|Student USN|Roll no|
+|Sl.no|Student Name|Student USN|Roll no|
 |-----|------------|-----------|-------|
 |1|Anirudh|01FE22BEC298|1939|
 |2|Abhay k|01FE22BEC290|1931|
