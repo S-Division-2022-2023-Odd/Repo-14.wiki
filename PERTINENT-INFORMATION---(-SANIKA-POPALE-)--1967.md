@@ -1,0 +1,30 @@
+NAME- SANIKA POPALE
+
+DESCRIPTION - 
+
+
+
+
+
+
+COMPONENTS - The components which are included in an poojari bot are 1) ELECTROMAGNET
+                                                                     2) ARMATURE
+                                                                     3) HAMMER
+                                                                     4) ARMATURE ROD
+                                                                     5) GONG
+                                                                     6) SPRING
+                                                                     7) IRON STRIP
+                                                                     8) CONTACT SCREW  
+                                                                     9) BELL
+                                                                    10) COIL
+                                                                    11) CONTACT NUT  
+
+WORKING PRINCIPLE- ( ELECTROMAGNETISM ) 
+
+
+
+
+MECHANISM - RINGING BELL MECHANISM 
+
+LINK -
+                                                                                
