@@ -29,11 +29,11 @@ Sl.no | Questions | Answers | Objective | Function | Constraint
 
 
 
-|LIST OF OBJECTIVES|
-|1.Machine should be user friendly.|
-|2.Machine should be semi automatic.|
-|3.Machine should be lightweight and heat resistant.|
-|4.Machine should assist the priest in performing aarti.|
+| LIST OF OBJECTIVES |
+| 1.Machine should be user friendly. |
+| 2.Machine should be semi automatic. |
+| 3.Machine should be lightweight and heat resistant. |
+| 4.Machine should assist the priest in performing aarti. |
 
 
 
