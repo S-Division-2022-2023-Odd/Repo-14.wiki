@@ -29,11 +29,12 @@ Sl.no | Questions | Answers | Objective | Function | Constraint
 
 
 
-| LIST OF OBJECTIVES |
-| 1.Machine should be user friendly. |
-| 2.Machine should be semi automatic. |
-| 3.Machine should be lightweight and heat resistant. |
-| 4.Machine should assist the priest in performing aarti. |
+|Sl.no|LIST OF OBJECTIVES|
+|-----|------------------|
+| 1.|Machine should be user friendly. |
+| 2.|Machine should be semi automatic. |
+| 3.|Machine should be lightweight and heat resistant. |
+| 4.|Machine should assist the priest in performing aarti. |
 
 
 
@@ -41,25 +42,26 @@ Sl.no | Questions | Answers | Objective | Function | Constraint
 Design a semi automatic poojari bot which will assist the priest to perform aarti and ring the bells. Adding to that the machine should be user-friendly, lightweight and heat resistant.
 
 
-**IDENTIFYING CONSTRAINTS:**
-1.Dimensions of 2 cubic feet.
-2.Machine should be able to perform aarti for atleast 2 minutes continuously.
-3.Cost of machine should be within 4000rs.
-4.The making of machine should be completed in the time period of 4 months.
+|Sl.no|**IDENTIFYING CONSTRAINTS:**|
+|-----|----------------------------|
+|1.|Dimensions of 2 cubic feet.|
+|2.|Machine should be able to perform aarti for atleast 2 minutes continuously.|
+|3.|Cost of machine should be within 4000rs.|
+|4.|The making of machine should be completed in the time period of 4 months.|
 
 
 **Problem definition version 1.2**
 Design a semi automatic poojari bot which will assist the priest to perform aarti and ring the bells. Adding to that the machine should be user-friendly, lightweight and heat resistant. Machine should not exceed the volume of 2 cubic feet, should be able to perform aarti and ring the bells for atleast 2 minutes continuously and should not exceed the budget of 4000rs.
 
 
-**ESTABLISHING FUNCTIONS:**
-
-1.Indicate that the machine is turned on/off.
-2.Perform aarti and ring the bells simultaneously.
-3.Rotate the aarti thaali in clockwise direction and in semi-circles.
-4.Indicate the completion of task.
-5.Wait for user's input until the next cycle
-6.Receive commands through sensors/buttons
+|Sl.no|**ESTABLISHING FUNCTIONS:**|
+|-----|---------------------------|
+|1.|Indicate that the machine is turned on/off.|
+|2.|Perform aarti and ring the bells simultaneously.|
+|3.|Rotate the aarti thaali in clockwise direction and in semi-circles.|
+|4.|Indicate the completion of task.|
+|5.|Wait for user's input until the next cycle.|
+|6.|Receive commands through sensors/buttons|
 
 
 **Problem definition version 1.3:**
