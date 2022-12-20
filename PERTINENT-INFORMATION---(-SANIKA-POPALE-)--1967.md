@@ -17,12 +17,12 @@ COMPONENTS - The components which are included in an poojari bot are 1) ELECTROM
                                                                     10) COIL
                                                                     11) CONTACT NUT  
 
-WORKING PRINCIPLE- ( ELECTROMAGNETISM ) 
+WORKING PRINCIPLE-(ELECTROMAGNETISM) 
 
 
 
 
-MECHANISM - RINGING BELL MECHANISM 
+MECHANISM - (RINGING BELL MECHANISM) 
 
 LINK -  https://hackaday.com/2016/12/02/quasimotor-a-robot-bell-ringer/
                                                                                 
