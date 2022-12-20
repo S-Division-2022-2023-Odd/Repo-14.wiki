@@ -25,5 +25,18 @@ Sl.no | Questions | Answers | Objective | Function | Constraint
 12 | Will both tasks; ringing the bell and aarti take place simultaneously? | Yes | yes |   |  
 13 | What kind of lamps are used in the aarti thaali? | Oil lamps or LED lamps | yes |   |  
 14 | How will be the movement of aarti around the axis of rotation? | clockwise and half rotation |   | yes |  
-15 | should the machine be user friendly | the machine should be user friendly | yes |   |  
+15 | should the machine be user friendly | the machine should be user friendly | yes |   |
 
+
+
+
+LIST OF OBJECTIVES:
+1.Machine should be user friendly
+2.Machine should be semi automatic
+3.Machine should be lightweight and heat resistant
+4.Machine should assist the priest in performing aarti
+
+
+
+PROBLEM DEFINITION VERSION 1.1
+1.Design a semi automatic poojari bot
