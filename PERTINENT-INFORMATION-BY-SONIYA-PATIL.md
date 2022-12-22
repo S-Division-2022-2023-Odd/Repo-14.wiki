@@ -31,6 +31,9 @@ Article link:
 
 https://www.reuters.com/article/us-japan-robotpriest-idUSKCN1B3133
 
+Video link:
+https://youtu.be/DFv-XCwgLBg
+
 
 3.
 Name of the robot: Fanuc M-6iB and RJ3iC
