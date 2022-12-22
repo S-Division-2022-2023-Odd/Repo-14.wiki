@@ -107,3 +107,19 @@ A diploma holder in Electrical Engineering in 1980 and certified in various tech
 Article link:
 https://www.newindianexpress.com/states/kerala/2019/apr/29/this-robot-performs-aarti-and-puja-even-after-32-years-1970272.html
 
+
+7.
+Name of the robot: Aarti performing robot by Patil Automation Pvt Ltd.
+
+![image](https://user-images.githubusercontent.com/120127005/209198588-5610d787-0dda-4be4-9f17-6ade584a0218.png)
+
+
+Description:
+Ahmedabad-based Patil Automation hit the idea of letting a robot perform the aarti for the elephant-headed god at its Pune facility. Primarily symbolising the removal of darkness, this ritual traditionally involves a priest or a devotee or blazing camphor in a circular pattern before a deity, accompanied by chants or hymns. The concept of offering prayers and obeisances to gods seems to changing. What was once, and still majorly a man's work, is now being done by a robot, at least in this video.
+Amidst all this is a robot who has taken offerin prayers to the next level.The machine can be seeing performing the aarti while one can hear the famous 'Achyutam Keshavam Krishna Damodaram' religious melody.
+
+Video link:
+https://youtu.be/tXvMpZHGQGA
+
+Article link:
+https://qz.com/india/1066718/the-robots-are-coming-for-one-of-hinduisms-holiest-ceremonies
