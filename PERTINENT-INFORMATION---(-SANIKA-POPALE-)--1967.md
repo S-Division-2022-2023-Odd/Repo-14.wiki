@@ -18,6 +18,10 @@ COMPONENTS - The components which are included in an poojari bot are 1) ELECTROM
                                                                     11) CONTACT NUT  
 
 WORKING PRINCIPLE-(ELECTROMAGNETISM) 
+                   The switch is pressesd and the current flows through the circuit, the electromagnet is powered and generates the magnetic feild and 
+                   attracts the iron strips over it, the striker strikes the gong (bell) , when it strikes the contact is brokenand the current stops 
+                   flowing through the circuit.This causes the electro magnet to loose its magnetic feild.The connected spring arm returns the striker to 
+                   its original position . the contact is restored and current flows through the circuit, The process is repeated from the Beginning .
 
 
 
