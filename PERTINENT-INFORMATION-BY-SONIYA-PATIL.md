@@ -66,3 +66,41 @@ The puppets are programmed so that when a sensor detects the presence of a visit
 
 But, despite the success of the robot-operated puppets, the Pulavars don’t want to lose the human touch and have decided to limit their use to stage performances while keeping the traditional hand-operated puppets for temple performances out of respect for the “beliefs and traditions of our elders”.
 
+Video link:
+https://www.youtube.com/watch?v=YpdQHrDBoqk
+
+
+5.
+Name of the robot: Drum machine robot
+
+
+![image](https://user-images.githubusercontent.com/120127005/209194326-84e34b7b-c630-486d-afee-3281b3dec802.png)
+
+
+Description:
+This unique little robot roams around looking for objects. When it finds one, it drums on it, samples the sound, then breaks into a pretty catchy rhythm using that new sound. The robot can also detect foot stomping or hand clapping and adjust its tempo to match it. According to the website, the materials cost about $120 and it took 5 hours to create. The builder made very clever use of commonly available items, even the wood from a cheese container! Powered by just four AA batteries, the robot remarkably uses no servo motors, and reportedly runs a very long time.
+
+Article link:
+https://www.trendhunter.com/trends/drum-machine-robot-autonomous-robot-makes-music-with-its-surroundings
+
+
+6. 
+Name of the robot: aarti and pooja performing robot by V S Sabu
+
+![image](https://user-images.githubusercontent.com/120127005/209195606-afad4b4c-bf19-4d11-8073-288867c3fa45.png)
+
+
+![image](https://user-images.githubusercontent.com/120127005/209195727-fb198e56-d61d-4785-b183-97c093feca40.png)
+
+
+Description:
+It is a robot performing all the pujas and rituals to an Ayyappa idol in the same way a priest does in the temple!.
+V S Sabu, 58, who developed reportedly the first autonomous robot in the country in his R&D lab in 1987 for educational purposes. The invention was acknowledged and lauded by the office of the then Prime Minister Rajiv Gandhi and the Technical Department of Education, Kerala.
+
+‘’I had no serious thoughts even then and now to commercially use its possibilities for religious purposes although the robot can perform all the rituals in a temple like performing arathi with incense to the idol, burning camphor, garlanding the idol, or lighting the traditional lamps and performing the arathi with lamps,” said Sabu, who has 38 years of experience in design, development and manufacturing apart from specialising in Robotics.
+
+A diploma holder in Electrical Engineering in 1980 and certified in various technologies, Sabu learnt the basics of the programme language used for operating the robot from former VSSC engineer Sudhakar Rao.
+
+Article link:
+https://www.newindianexpress.com/states/kerala/2019/apr/29/this-robot-performs-aarti-and-puja-even-after-32-years-1970272.html
+
