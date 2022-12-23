@@ -53,7 +53,7 @@ Picture  :
     
 vedio   :       https://youtu.be/HpTp227586s 
 
-  Working principle :  it works based on electricity . In circuit When the current flows the coil becomes an electromagnetic . The electromagnetic pulls the clapper the hammer strikes the gong .When the hammer strikes, the circuit is broken.This type electromagn   
+  Working principle :  it works based on electricity . In circuit When the current flows the coil becomes an electromagnetic . The electromagnetic pulls the clapper the hammer strikes the gong .When the hammer strikes, the circuit is broken.This type electromagnetic bell works.   
 
  
 
