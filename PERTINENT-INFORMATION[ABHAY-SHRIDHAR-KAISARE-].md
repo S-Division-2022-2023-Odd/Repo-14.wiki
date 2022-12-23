@@ -3,7 +3,7 @@ Poojari bot help the priest in performing his daily tasks. our need statement is
 
 
 # WORKING PRINCIPLE
-we are using here an wheel to ring the bell we are connecting an motor to the wheel through a chain which will have a thru and fro motion which will assist in ringing the bells these mehanisms is used to ring the bells in many places around the world.
+we are using here an wheel to ring the bell.we are connecting an motor to the wheel on which we have connected our aarti bell, through a chain which will have a thru and fro motion will assist in ringing the bells these mechanism is used to ring the bells in many places around the world.
 
 
 # LINKS
