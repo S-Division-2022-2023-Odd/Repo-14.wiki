@@ -1,5 +1,5 @@
 # DESCRIPTION
-Poojari bot help the priest in performing his daily tasks. our need statement is to design a poojari bot which will assist the poojari in making aarti and ringing bells as artis are one of the most important rituals in Hinduism. no pooja is done without an aarti so we are trying to help the priest by [ performing aarti and ringing the bells.
+Poojari bot help the priest in performing his daily tasks. our need statement is to design a poojari bot which will assist the poojari in making aarti and ringing bells as artis are one of the most important rituals in Hinduism. no pooja is concluded without an aarti so we are trying to help the priest by performing aarti and ringing the bells.
 
 
 # WORKING PRINCIPLE
