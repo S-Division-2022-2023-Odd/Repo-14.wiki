@@ -6,9 +6,13 @@ Pujari is a designation given to a Hindu temple priest who perform puja. To make
 In this unique mechanism of the arti bot we are performing the arti and ringing the bells in a same mechanism. The mechanism description goes like this.. 
 The dc motor is connected to an gear which will rotate and will make the mechanism to rotate .The connectors will start doing their process. By this process the mechanism performs the arti and ring the bell. this is the simple description of our mechanism to watch this mechanism working visit this link..,  
       
+![image](https://user-images.githubusercontent.com/120012819/209262897-c854544c-d52d-40ba-94c0-a01a4a29feb4.png)
 
-                                   https://youtube.com/shorts/q_Y-DwSL7V8?feature=share
 
+# links 
+
+https://www.youtube.com/shorts/q_Y-DwSL7V8
+                                  
 
 
 
