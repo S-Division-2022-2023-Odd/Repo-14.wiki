@@ -7,6 +7,8 @@ In this unique mechanism of the arti bot we are performing the arti and ringing 
 The dc motor is connected to an gear which will rotate and will make the mechanism to rotate .The connectors will start doing their process. By this process the mechanism performs the arti and ring the bell. this is the simple description of our mechanism to watch this mechanism working visit this link..,  
       
 ![image](https://user-images.githubusercontent.com/120012819/209262897-c854544c-d52d-40ba-94c0-a01a4a29feb4.png)
+![image](https://user-images.githubusercontent.com/120012819/209263083-cdd9ddec-fc87-44c6-88b3-da8cf33b9490.png)
+
 
 
 # links 
