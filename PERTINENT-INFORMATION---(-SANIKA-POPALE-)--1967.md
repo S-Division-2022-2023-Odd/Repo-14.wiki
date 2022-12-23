@@ -1,4 +1,6 @@
 
+![bell_Diagram (1)](https://user-images.githubusercontent.com/120157758/209264306-ad6f8e94-16b8-46ce-84e0-a36b23b9f776.jpg)
+
 
 NAME- SANIKA POPALE
 
