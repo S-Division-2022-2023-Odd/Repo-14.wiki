@@ -1,4 +1,31 @@
-  ROBOT PERFORMING AARTI AND POOJA
+
+![IMG_20221223_091530](https://user-images.githubusercontent.com/120157758/209267805-88269e2f-d48a-4aec-aed0-ca5471031a9f.jpg)
+  
+
+✴️ DESCRIPTION - It may seem like an out there move, but a 400-year-old Japanese temple has brought in a robot named Mindar to preach sermons.[Mindar] can meet a lot of people and store a lot of information [over time]. It will evolve infinitely."
+The temple has been accused of sacrilege by some critics, but Goto rejects these claims.
+"Buddhism isn't a belief in a God, it's pursuing Buddha's path," he adds. "It doesn't matter whether it's represented by a machine, a piece of scrap metal or a tree."
+Mindar, which has a gender-neutral body, was developed as a collaboration between the Kodaiji temple and robotics professor Hiroshi Ishiguro of Osaka University, with a reported cost of around $1 million.
+ 
+✴️LINK - https://www.cnn.com/travel/article/mindar-android-buddhist-priest-japan/index.html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ROBOT PERFORMING AARTI AND POOJA
  
 ![IMG_20221223_085951](https://user-images.githubusercontent.com/120157758/209265883-091dd5aa-758f-46c4-b5d2-da327cd6930f.jpg)
 
