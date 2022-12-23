@@ -35,6 +35,8 @@ Link     :                https://youtu.be/6Yy1ECu4JVo
  
 
 Name  :     Ringing Bell Mechanism in Church 
+picture  :  
+![image](https://user-images.githubusercontent.com/120097764/209266720-6afd443c-9fc9-4e67-86ae-698f8e042e65.png)
 
  
 
@@ -46,7 +48,10 @@ Link      :      [ringing bell mechanism - Search (bing.com)](https://www.bing.c
 
 Name     :        electric bell mechanism  
 
-Picture   & vedio   :  https://youtu.be/HpTp227586s 
+Picture  :   
+![image](https://user-images.githubusercontent.com/120097764/209267010-52deaa78-1b51-4db7-8bd8-644b4d078462.png)
+    
+vedio   :       https://youtu.be/HpTp227586s 
 
   Working principle :  it works based on electricity . In circuit When the current flows the coil becomes an electromagnetic . The electromagnetic pulls the clapper the hammer strikes the gong .When the hammer strikes, the circuit is broken.This type electromagn   
 
