@@ -1,4 +1,13 @@
 
+![IMG_20221223_085951](https://user-images.githubusercontent.com/120157758/209265883-091dd5aa-758f-46c4-b5d2-da327cd6930f.jpg)
+
+
+DESCRIPTION - THIRUVANANTHAPURAM: Imagine this: A robot performing all the pujas and rituals to an Ayyappa idol in the same way a priest does in the temple! Now, suspend your imagination. For, this is reality. A reality that dates back to three decades much before Malayalees had come to terms with the word ‘robotics.’
+         
+SOURCE LINK - https://www.newindianexpress.com/states/kerala/2019/apr/29/this-robot-performs-aarti-and-puja-even-after-32-years-1970272.html
+
+
+
 ![bell_Diagram (1)](https://user-images.githubusercontent.com/120157758/209264306-ad6f8e94-16b8-46ce-84e0-a36b23b9f776.jpg)
 
 
