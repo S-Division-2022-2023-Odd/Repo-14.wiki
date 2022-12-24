@@ -1,0 +1,2 @@
+# AARTI AND BELL RINGING BOT:
+aarti is one of the most important ritual in an pooja in Hinduism. no pooja is concluded without an aarti.so we are trying to assist the poojari in doing his aarti by doing the aarti and ringing the bells. the bot can perform all the major tasks by a poojari without an human intervension and with an good precision. we will attach the bells to a rim and as the rim will rotate the bells will also move.
