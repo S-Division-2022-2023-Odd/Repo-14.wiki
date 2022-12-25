@@ -45,7 +45,9 @@ The temple has been accused of sacrilege by some critics, but Goto rejects these
 
 Description:
 Ahmedabad-based Patil Automation hit the idea of letting a robot perform the aarti for the elephant-headed god at its Pune facility. Primarily symbolising the removal of darkness, this ritual traditionally involves a priest or a devotee or blazing camphor in a circular pattern before a deity, accompanied by chants or hymns. The concept of offering prayers and obeisances to gods seems to changing. What was once, and still majorly a man's work, is now being done by a robot, at least in this video.
-Amidst all this is a robot who has taken offerin prayers to the next level
+Amidst all this is a robot who has taken offerin prayers to the next level   
+
+
 
  
 
