@@ -32,5 +32,10 @@ we are making a system which will be able to perform aarti and ring bells. we wi
 
 
 
+![image](https://user-images.githubusercontent.com/120012819/209465859-0a1803b3-e0a3-403e-9cb7-75f5ead2cfa3.png)
+
+
+
+
 # LINKS:  https://www.youtube.com/watch?v=lbtMeUDZFiA
 
