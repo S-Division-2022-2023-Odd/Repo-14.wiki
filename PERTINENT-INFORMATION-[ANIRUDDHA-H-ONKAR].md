@@ -26,6 +26,13 @@ Description: Using the form of technological expertise, a student designed a rob
 ## links 
 https://www.latestly.com/social-viral/ganpati-aarti-performing-robot-designed-by-young-student-in-pune-to-have-ganeshotsav-celebrations-amid-social-distancing-watch-video-1983149.html
 
+
+3] ![IMG_20221223_091530](https://user-images.githubusercontent.com/120157758/209267805-88269e2f-d48a-4aec-aed0-ca5471031a9f.jpg)
+  
+
+✴️ DESCRIPTION - It may seem like an out there move, but a 400-year-old Japanese temple has brought in a robot named Mindar to preach sermons.[Mindar] can meet a lot of people and store a lot of information [over time]. It will evolve infinitely."
+The temple has been accused of sacrilege by some critics, but Goto rejects these claims.
+"Buddhism isn't a belief in a God, it's pursuing Buddha's path," he adds. "It doesn't matter whether it's represented by a machine, a piece of scrap metal or a tree."
  
 
  
