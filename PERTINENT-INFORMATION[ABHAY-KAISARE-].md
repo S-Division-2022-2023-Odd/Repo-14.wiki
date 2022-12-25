@@ -25,7 +25,7 @@ aarti is one of the most important ritual in an pooja in Hinduism. no pooja is c
 10.control system
 
 # MECHANISM
-we are making a system which will be able to perform aarti and ring bells. we will be using a rim a chain and a dc motor to rotate the bells in an thru and fro motion which will assist in ringing the bells. this mechanism is being used in many parts of the world due to its easy working. we will use a disc to rotate the thali it will be able to rotate the thali at any desired rpm. it will be equipped with a gripper to hold the thali. we can do both complete and semi-circles using this mechanism. 
+we are making a system which will be able to perform aarti and ring bells. we will be using a rim a chain and a dc motor to rotate the bells in an to and fro motion which will assist in ringing the bells. this mechanism is being used in many parts of the world . we will be using a slider crank mechanism to perform the aarti . The crank which is the rotating disc, the slider which slides inside the tube and the connecting rod which joins the parts together. As the slider moves to the right the connecting rod pushes the wheel round for the first 180 degrees of wheel rotation. When the slider begins to move back into the tube, the connecting rod pulls the wheel  round to complete the rotation.
 
 # REFERENCE IMAGES:
 ![image](https://user-images.githubusercontent.com/120012819/209420936-d8745be1-01b9-48c6-b350-9dd9efadcb81.png)
