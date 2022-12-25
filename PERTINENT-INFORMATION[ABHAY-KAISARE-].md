@@ -39,5 +39,5 @@ we are making a system which will be able to perform aarti and ring bells. we wi
 
 # LINKS:  https://www.youtube.com/watch?v=lbtMeUDZFiA
           
-          https://www.technologystudent.com/cams/crkslid1.htm
+         ## https://www.technologystudent.com/cams/crkslid1.htm
 
