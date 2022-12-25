@@ -32,7 +32,13 @@ https://www.latestly.com/social-viral/ganpati-aarti-performing-robot-designed-by
 
 ✴️ DESCRIPTION - It may seem like an out there move, but a 400-year-old Japanese temple has brought in a robot named Mindar to preach sermons.[Mindar] can meet a lot of people and store a lot of information [over time]. It will evolve infinitely."
 The temple has been accused of sacrilege by some critics, but Goto rejects these claims.
-"Buddhism isn't a belief in a God, it's pursuing Buddha's path," he adds. "It doesn't matter whether it's represented by a machine, a piece of scrap metal or a tree."
+"Buddhism isn't a belief in a God, it's pursuing Buddha's path," he adds. "It doesn't matter whether it's represented by a machine, a piece of scrap metal or a tree."  
+
+4] we are making a system which will be able to perform aarti and ring bells. we will be using a rim a chain and a dc motor to rotate the bells in an thru and fro motion which will assist in ringing the bells. this mechanism is being used in many parts of the world due to its easy working. we will use a disc to rotate the thali it will be able to rotate the thali at any desired rpm. it will be equipped with a gripper to hold the thali. we can do both complete and semi-circles using this mechanism. 
+
+# REFERENCE IMAGES:
+![image](https://user-images.githubusercontent.com/120012819/209420936-d8745be1-01b9-48c6-b350-9dd9efadcb81.png)
+
  
 
  
