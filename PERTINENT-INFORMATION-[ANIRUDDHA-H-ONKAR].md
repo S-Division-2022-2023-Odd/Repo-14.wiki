@@ -37,7 +37,15 @@ The temple has been accused of sacrilege by some critics, but Goto rejects these
 4] we are making a system which will be able to perform aarti and ring bells. we will be using a rim a chain and a dc motor to rotate the bells in an thru and fro motion which will assist in ringing the bells. this mechanism is being used in many parts of the world due to its easy working. we will use a disc to rotate the thali it will be able to rotate the thali at any desired rpm. it will be equipped with a gripper to hold the thali. we can do both complete and semi-circles using this mechanism. 
 
 # REFERENCE IMAGES:
-![image](https://user-images.githubusercontent.com/120012819/209420936-d8745be1-01b9-48c6-b350-9dd9efadcb81.png)
+![image](https://user-images.githubusercontent.com/120012819/209420936-d8745be1-01b9-48c6-b350-9dd9efadcb81.png) 
+
+
+4]![image](https://user-images.githubusercontent.com/120127005/209198588-5610d787-0dda-4be4-9f17-6ade584a0218.png)
+
+
+Description:
+Ahmedabad-based Patil Automation hit the idea of letting a robot perform the aarti for the elephant-headed god at its Pune facility. Primarily symbolising the removal of darkness, this ritual traditionally involves a priest or a devotee or blazing camphor in a circular pattern before a deity, accompanied by chants or hymns. The concept of offering prayers and obeisances to gods seems to changing. What was once, and still majorly a man's work, is now being done by a robot, at least in this video.
+Amidst all this is a robot who has taken offerin prayers to the next level
 
  
 
