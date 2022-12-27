@@ -17,9 +17,9 @@ Task 2: Pugh chart for the alternate designs
 |3|Lightweight|8|Datum|++|+|0|+|
 |4|Heat-resistance|6|Datum|-|+|-|+|
 |5|Convenient assistance|9|Datum|0|-|+|+|
-| |score(+) |0|3|2|2|5|
-| |score(-) |0|2|3|1|0|
-| |Total score|0|1|-1|1|5|
+| |score(+) | |0|3|2|2|5|
+| |score(-) | |0|2|3|1|0|
+| |Total score| |0|1|-1|1|5|
 
 Task 3: Justifications of the allocated score
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
