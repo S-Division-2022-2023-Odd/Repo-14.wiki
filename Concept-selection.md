@@ -12,11 +12,11 @@ Task 2: Pugh chart for the alternate designs
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 |Sl.no|Objective|Weights|Design-1|Design-2|Design-3|Design-4|Design-5|
 |-----|---------|-------|--------|--------|--------|--------|--------| 
-|1| User-friendly|4|Datum|
-|2|Semi-automatic|5|Datum|
-|3|Lightweight|8|Datum|
-|4|Heat-resistance|6|Datum|
-|5|Convenient assistance|9|Datum|
+|1| User-friendly|4|Datum|+|-|0|++|
+|2|Semi-automatic|5|Datum|-|-|+|0|
+|3|Lightweight|8|Datum|++|+|0|+|
+|4|Heat-resistance|6|Datum|-|+|-|+|
+|5|Convenient assistance|9|Datum|0|-|+|+|
 | |score(+) 
 | |score(-) 
 | |Total score
