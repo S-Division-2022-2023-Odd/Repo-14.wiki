@@ -1,4 +1,5 @@
 | SL.NO | COMPONENTS | QUANTITY |
+|-------|------------|----------|
 |1 | FOAM SHEETS | 2|
 |2 | ACRYLIC SHEETS|2|
 | 3| DC MOTOR | 1|
