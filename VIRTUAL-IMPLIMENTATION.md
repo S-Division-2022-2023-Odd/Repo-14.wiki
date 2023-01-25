@@ -17,6 +17,19 @@
 | 14 | buttons | 02 | 50|
 | 15 | LED Light|10| 20|
 
+
+
+
+
+### 3D MODEL
+![image](https://user-images.githubusercontent.com/120012819/214536354-3f79ff14-a484-4aae-b729-73a7062d3b52.png)
+
+
+
+
+
+
+
 ### CIRCUIT DIAGRAM
 
 ![Screenshot_20230120_091850](https://user-images.githubusercontent.com/120157758/213625524-c833e2ce-1b1a-4d2b-9859-d01fffda4543.png)
