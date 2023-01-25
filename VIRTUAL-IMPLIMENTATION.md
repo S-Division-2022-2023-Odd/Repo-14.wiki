@@ -1,11 +1,18 @@
-| SL.NO | COMPONENTS | QUANTITY |DISCRIPTION FOR PARTS|
-|-------|------------|----------|----------|
-|1 | FOAM SHEETS | 2|2 ft * 2ft|
-|2 | ACRYLIC SHEETS|2|2ft *2ft|
-| 3| DC MOTOR | 1| 30 rpm|
-|4| RELAY MODULE| 1 |2 channel 5 volt |
-|5| IR SENSOR | 1| active low |
-|6| 12V ADAPTOR | 1 | |
+|SL.NO |  PART NAME | QUANTITY REQUIRED |   COST in ₹  |
+|------|------------|-------------------|--------------| 
+|  01 |  DC Motor |   01  | 120 |
+| 02 | IR Sensor |  01 | 25 | 
+| 03 | Arduino Mega 2560 |  01  |  1150 |
+| 04 | 2 channel relay module | 01 |  70 |
+| 05 | Adapter of 12 v | 01  | 290 | 
+| 06 | Acrylic sheets thickness of 5mm |  2 | 400 |
+| 07 | Disk | 1 | 30 |
+| 08 | Jumper wires | 10 and 10 | 20 |
+| 09 | Single strand Wires red yellow and black |  20 cm each |  40 |
+| 11 | Bread Board | 01 | 80 | 
+| 12 | Foam sheet | 02 | 200 |
+| 14 | buttons | 02 | 50|
+| 15 | LED Light|10| 20|
 
 
        CIRCUIT DIAGRAM
