@@ -1,12 +1,12 @@
 ### BILL OF MATERIALS
 
 
-|SL.NO |  PART NAME | QUANTITY REQUIRED |   COST in ₹  |
-|------|------------|-------------------|--------------| 
-|  01 |  DC Motor |   01  | 120 |
-| 02 | IR Sensor |  01 | 25 | 
-| 03 | Arduino Mega 2560 |  01  |  1150 |
-| 04 | 2 channel relay module | 01 |  70 |
+|SL.NO |  PART NAME | DESCRIPTION| QUANTITY REQUIRED |  
+|------|------------|------------|-------------------| 
+|  01 |  DC Motor |12v|   01  |
+| 02 | IR Sensor |high low|  01 | 25 | 
+| 03 | Arduino Mega 2560 | |  01  |
+| 04 | 2 channel relay module || 01 |  70 |
 | 05 | Adapter of 12 v | 01  | 290 | 
 | 06 | Acrylic sheets thickness of 5mm |  2 | 400 |
 | 07 | Disk | 1 | 30 |
