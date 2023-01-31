@@ -37,5 +37,7 @@
 
 Motor Sizing and Battery Sizing:
 -------------------------------------------------------------------------------------------------------------------------------------------------
+blob:https://web.whatsapp.com/d89e7601-c3ac-4e9b-9262-56e6d9e161b5
 
+blob:https://web.whatsapp.com/b4fc2eb3-0e3f-453c-82ab-246ebc06a2a8
 
