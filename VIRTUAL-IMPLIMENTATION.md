@@ -2,18 +2,18 @@
 
 |Sl.no|Part Name|Material of the part|Description|Quantity Required|Fabrication Process (if needed)|
 |-----|---------|--------------------|-----------|-----------------|-------------------------------|
-|01|DC Motor|||01||
-|02|IR Sensor|
+|01|DC Motor||12 v|01||
+|02|IR Sensor|||
 |03|Aurdino Mega||AT 2560|01|
 |04|2 channel relay module|
-|05|Slider crank mechanism ||
+|05|Slider crank mechanism |Foam sheets and acrylic sheets|
 |06|Disc|Acrylic Sheet|
 |07|L-Clamp| 
-|08|Front casing|Foam Sheet|
+|08|Front casing | Foam Sheet|
 |09|Nuts And Bolts|
 |10|Male To Female Wire|
 |11|Male To Male Wires|
-|12|Bell stand|Acrylic sheet|
+|12|Bell stand |Acrylic sheet|
 
 
 
