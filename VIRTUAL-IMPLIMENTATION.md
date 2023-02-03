@@ -7,9 +7,9 @@
 |03|Aurdino Mega||AT 2560|01|
 |04|2 channel relay module|
 |05|Slider crank mechanism |Foam sheets and acrylic sheets|
-|06|Disc|Acrylic Sheet|
+|06|Disc|Acrylic Sheet|25 cm diameter |
 |07|L-Clamp| 
-|08|Front casing | Foam Sheet|
+|08|Front casing | Foam Sheet|8 mm thickness|
 |09|Nuts And Bolts|
 |10|Male To Female Wire|
 |11|Male To Male Wires|
