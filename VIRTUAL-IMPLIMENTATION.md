@@ -46,8 +46,6 @@ Motor Sizing and Battery Sizing:
 System Flowchart:
 -------------------------------------------------------------------------------------------------------------------------------------------------
 ![image](https://user-images.githubusercontent.com/120127005/215816254-d958d5af-53df-4c08-be51-ba58af695b7a.png)
- 
-![image](https://user-images.githubusercontent.com/120012819/216518544-701ae634-bb66-4c6f-ad4a-37ea4500cee6.png)
 
 ![image](https://user-images.githubusercontent.com/120012819/216518982-79d1424a-bf4d-4a19-9b67-d822f259ce5c.png)
 
